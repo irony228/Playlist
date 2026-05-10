@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Playlist</string>
+    <string name="addSong">Добавить песню</string>
+    <string name="artist">Исполнитель</string>
+    <string name="year">Год</string>
+    <string name="duration">Длительность</string>
+    <string name="title">Название</string>
+    <string name="sumDuration">Общая продолжительность:</string>
+    <string name="songCount">Количество песен:</string>
+</resources>
